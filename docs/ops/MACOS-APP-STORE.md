@@ -358,7 +358,74 @@ Las 5 capturas quedan en `~/Desktop/appstore-*.png` a `2880 × 1800` px (o `1440
 | 2026-11-23 | Fase 5 | Seguimiento: sin cambio de política — **no reenviar**; estado vivo solo en Resolution Center / App Store Connect (Apple ID `6834470521`, build 46). Agente sin sesión ASC → verificación manual pendiente | 🟡 Esperando Apple |
 | 2026-11-26 | Fase 5 | Sin respuesta de Apple (10 días). Preparada `1.0.0` (build `47`): idioma inicial según macOS (inglés fuera de sistemas en español), nombre unificado **BoardComposer Studio** en ES/EN, notas al revisor en inglés. Recordatorio en Resolution Center (sección 7). **No reenviar** hasta respuesta de Apple o apelación | 🟡 Esperando Apple |
 | 2026-11-26 | Fase 5 | *Seller name* confirmado: **Eugenio de Frutos Sanchez**. Copyright `Info.plist` y `organizationName` alineados con él (antes «EDF Developer»). TablaTeca rechazada con la misma 4.3/4.2.6 → patrón a nivel de cuenta | 🟡 Esperando Apple |
-| 2026-11-26 | Fase 5 | Recordatorio enviado en Resolution Center (versión corta: solo corrección de ~45.000 líneas; **sin** párrafo de contexto de cuenta ni nota «EDF Developer» de la sección 7, reservados por si Apple pregunta). Build `1.0.0` (`47`) sin firmar generada y verificada manualmente (UI en inglés). TablaTeca respondida y de nuevo en revisión. Apelación al App Review Board si no hay respuesta hacia el 2026-12-03 | 🟡 Esperando Apple |
+| 2026-11-26 | Fase 5 | Recordatorio enviado en Resolution Center (versión corta: solo corrección de ~45.000 líneas; **sin** párrafo de contexto de cuenta ni nota «EDF Developer» de la sección 7, reservados por si Apple pregunta). Build `1.0.0` (`47`) sin firmar generada y verificada manualmente (UI en inglés). TablaTeca respondida y de nuevo en revisión. Si silencio hacia ~2026-12-03 → Contact Us / ping Resolution Center (**no** ARB solo por silencio; ver §8) | 🟡 Esperando Apple |
+| 2026-11-30 | Fase 5 | Checklist + borradores §8: silencio ≠ App Review Board; ARB solo tras rechazo formal. Confirmado manual: **último mensaje nuestro 2026-11-26** (follow-up corto; sin párrafo cuenta / «EDF Developer»); **Apple sin respuesta**. Pausa contacto hasta **2026-12-03** → entonces Contact Us / §8.2. **No** reenviar build; **no** ARB por silencio | 🟡 Esperando Apple (revisar 2026-12-03) |
+
+---
+
+## 8. Checklist 2026-11-30 → ~2026-12-03 (silencio vs rechazo)
+
+> Apple: *do not resubmit*; contestar en Resolution Center.  
+> ARB ([docs](https://developer.apple.com/help/app-review/after-submitting-for-review/appeal-to-the-app-review-board/)): **una** apelación por app rechazada/retirada. **No** usar ARB para pedir estado ni para peticiones de más información.  
+> Agente sin sesión ASC → verificación **manual**.
+
+### 8.1 Estado vivo + checklist **2026-12-03**
+
+**Hecho 2026-11-30 (manual):** último contacto nuestro = follow-up **2026-11-26** en Resolution Center. Apple **sin respuesta**. Sin nuevo ping hasta la fecha de revisión.
+
+1. [ ] **2026-12-03:** Abrir **Apps → BoardComposer → App Review / Resolution Center**.
+2. [ ] Anotar estado vivo de la submission (`878b3b3b-…` / build **46**): ¿mensaje nuevo de Apple?
+3. [ ] **Si Apple contestó** → responder en el hilo (no reenviar `.pkg`). Usar material reservado de §7 (contexto cuenta / «EDF Developer») solo si preguntan.
+4. [ ] **Si sigue silencio** → **no** ARB. Preferir [Contact Us](https://developer.apple.com/contact/) → App Review / status; alternativa ping §8.2 en el mismo hilo.
+5. [ ] **Si hay rechazo formal** tras las respuestas 4.3 / 4.2.6 → entonces sí **una** apelación ARB (§8.3). Citar 4.3(a), 4.3(b) y 4.2.6 punto a punto.
+6. [ ] Build `1.0.0` (`47`) queda en reserva; **no** subir hasta que Apple diga reenviar o acepte.
+7. [ ] Hasta **2026-12-03:** no más mensajes a App Review (salvo que Apple escriba antes).
+
+### 8.2 Ping por silencio (Resolution Center o Contact Us) — inglés
+
+```text
+Hello App Review Team,
+
+I am writing regarding BoardComposer (Apple ID 6834470521, version 0.4.4, build 46, Submission ID 878b3b3b-9b09-46e8-843f-1c60268f74a1).
+
+On November 16 I replied in full to your nine questions about Guidelines 4.3 and 4.2.6. On November 26 I sent a short follow-up with one correction (codebase size). As instructed, I have not resubmitted the app.
+
+Could you please confirm whether my answers are sufficient to continue the review, or whether you need anything further (for example a screen recording, sample .bcproj files, or more detail on the solvers and exporters)?
+
+Thank you for your time.
+
+Best regards,
+Eugenio de Frutos Sanchez
+```
+
+### 8.3 Borrador App Review Board — **solo si hay rechazo formal**
+
+Enviar vía [Submit an appeal to App Review](https://developer.apple.com/contact/app-store/?topic=appeal). Una apelación. No mezclar petición de status.
+
+```text
+App: BoardComposer (Apple ID 6834470521)
+Version / build under review: 0.4.4 / 46
+Submission ID: 878b3b3b-9b09-46e8-843f-1c60268f74a1
+Guidelines cited: 4.3(a), 4.3(b), 4.2.6
+
+I disagree with the rejection. I already replied in App Store Connect on 2026-11-16 answering all nine App Review questions in full, and followed up on 2026-11-26. I have not resubmitted, as instructed.
+
+How the app meets each cited requirement:
+
+4.3(a) — Not multiple Bundle IDs of the same app.
+BoardComposer has a single Bundle ID (com.edefrutos.boardcomposer). It is not a reskin or localized clone of another app on my account. Other apps on the account (TablaTeca, mail/task utilities, etc.) use different stacks and domains; none share solvers, .bcproj, or cutting-stock workflow.
+
+4.3(b) — Distinct from widely available commodity apps.
+This is a specialized offline 2D cutting-stock CAD/CAM tool for sheet materials: multi-panel MaxRects/Skyline/Beam Search, kerf and grain constraints, multi-candidate ranking with local explanations, interactive canvas (drag/swap/freeze/repack), remnant promotion into project stock, and native DXF/SVG/PDF/CSV workshop exports. It is not a generic calculator, template, or low-effort utility in the categories named under 4.3(b).
+
+4.2.6 — Not a thin wrapper / template / incomplete product.
+The product is a full native macOS App Sandbox app (~45,000 lines of original application code plus a comparable automated test suite), with its own project format, revision ring, material catalog, and CAD/workshop exporters. UI language follows the preferred macOS language on first launch; publisher identity matches the App Store Connect seller name (Eugenio de Frutos Sanchez).
+
+I am available for a call (CET / Spanish or English) and can provide a screen recording or sample .bcproj files if helpful.
+
+Best regards,
+Eugenio de Frutos Sanchez
+```
 
 ---
 
@@ -421,7 +488,7 @@ Eugenio de Frutos Sanchez
 
 ## 7. Seguimiento en Resolution Center (2026-11-26)
 
-> Enviar en el **mismo hilo** del Resolution Center. No adjuntar build nuevo mientras Apple no conteste. Si no hay respuesta en ~7 días más, apelar ante el App Review Board.
+> Enviar en el **mismo hilo** del Resolution Center. No adjuntar build nuevo mientras Apple no conteste. Si sigue silencio ~2026-12-03 → §8.2 (Contact Us / ping). **ARB solo** tras rechazo formal (§8.3).
 
 ```text
 Hello App Review Team,

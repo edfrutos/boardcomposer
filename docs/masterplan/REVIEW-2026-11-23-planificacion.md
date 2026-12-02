@@ -28,19 +28,23 @@ fichero (actualizado).
 
 ## 2. Situación
 
-Ciclo `0.4.5.dev0`. Ola 56 **cerrada**. Cola producto **vacía**.
-Ops paralelo: App Review — **no reenviar**; esperar Apple (respuesta
-Guidelines 4.3 / 4.2.6 enviada 2026-11-16; Submission ID
-`878b3b3b-9b09-46e8-843f-1c60268f74a1`). Estado vivo solo en App Store
-Connect (Resolution Center); sin API/sesión agent → verificar manual.
+Ciclo `1.0.0.dev0` (MAS `1.0.0` build 47 en reserva; review sigue en
+`0.4.4` build **46**). Ola 56 **cerrada**. Cola producto **vacía**.
+Ops MAS: respuestas 4.3/4.2.6 el 2026-11-16; follow-up 2026-11-26;
+**Apple sin respuesta al 2026-11-30**. Pausa hasta **2026-12-03**.
+Submission `878b3b3b-9b09-46e8-843f-1c60268f74a1`. **No** reenviar.
 
 ---
 
 ## 3. Siguientes pasos
 
-1. **Cola `0.4.5` vacía** — decidir panel que agrupe métricas antes de
-   abrir ola 57; no añadir otra métrica a la barra.
-2. **Ops MAS** — Resolution Center; build 46 TestFlight; **no reenviar**.
+1. **Ops MAS (calendario)** — 2026-11-30: silencio Apple tras follow-up
+   2026-11-26. **Pausa** contacto. Revisar **2026-12-03** (Contact Us /
+   §8 `MACOS-APP-STORE.md`); **no** ARB por silencio; **no** reenviar.
+2. **Cola `0.4.5` vacía** — decisión tomada en charla 2026-11-29/30:
+   ola 57 = slim status + métricas en **Inspector** (SCR-004), no más
+   chips en barra. Abrir IDE solo tras gate MAS del 3-dic o si se prioriza
+   explícito.
 3. Piloto DT-0006 D; gate release.
 4. No priorizar IDE-0008 / LLM / DT-0006 C / IDE-0101–0102.
 
