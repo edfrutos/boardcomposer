@@ -1,6 +1,6 @@
 from dataclasses import dataclass, field
 
-from boardcomposer.layout.bounds import bounding_rectangle
+from boardcomposer.geometry.bounds import bounding_rectangle
 
 from .explanation import SolutionExplanation
 from .offcut import Offcut
