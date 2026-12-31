@@ -360,37 +360,43 @@ Las 5 capturas quedan en `~/Desktop/appstore-*.png` a `2880 × 1800` px (o `1440
 | 2026-11-26 | Fase 5 | *Seller name* confirmado: **Eugenio de Frutos Sanchez**. Copyright `Info.plist` y `organizationName` alineados con él (antes «EDF Developer»). TablaTeca rechazada con la misma 4.3/4.2.6 → patrón a nivel de cuenta | 🟡 Esperando Apple |
 | 2026-11-26 | Fase 5 | Recordatorio enviado en Resolution Center (versión corta: solo corrección de ~45.000 líneas; **sin** párrafo de contexto de cuenta ni nota «EDF Developer» de la sección 7, reservados por si Apple pregunta). Build `1.0.0` (`47`) sin firmar generada y verificada manualmente (UI en inglés). TablaTeca respondida y de nuevo en revisión. Si silencio hacia ~2026-12-03 → Contact Us / ping Resolution Center (**no** ARB solo por silencio; ver §8) | 🟡 Esperando Apple |
 | 2026-11-30 | Fase 5 | Checklist + borradores §8: silencio ≠ App Review Board; ARB solo tras rechazo formal. Confirmado manual: **último mensaje nuestro 2026-11-26** (follow-up corto; sin párrafo cuenta / «EDF Developer»); **Apple sin respuesta**. Pausa contacto hasta **2026-12-03** → entonces Contact Us / §8.2. **No** reenviar build; **no** ARB por silencio | 🟡 Esperando Apple (revisar 2026-12-03) |
+| 2026-12-31 | Fase 5 | Estado leído en App Store Connect: **Pendiente de revisión** desde el **2026-12-01 11:35**. El Historial muestra «Rechazado» por Apple el 2026-11-16 y reenvío desde nuestra cuenta el 2026-12-01, con la misma submission (`878b3b3b-…`) y la misma build **46**. Sin mensajes de Apple desde el 2026-11-16. Borrador §8.2 actualizado, **sin enviar** | 🟡 En cola de revisión |
 
 ---
 
-## 8. Checklist 2026-11-30 → ~2026-12-03 (silencio vs rechazo)
+## 8. Seguimiento de la revisión (silencio vs rechazo)
 
 > Apple: *do not resubmit*; contestar en Resolution Center.  
 > ARB ([docs](https://developer.apple.com/help/app-review/after-submitting-for-review/appeal-to-the-app-review-board/)): **una** apelación por app rechazada/retirada. **No** usar ARB para pedir estado ni para peticiones de más información.  
 > Agente sin sesión ASC → verificación **manual**.
 
-### 8.1 Estado vivo + checklist **2026-12-03**
+### 8.1 Estado vivo (2026-12-31)
 
-**Hecho 2026-11-30 (manual):** último contacto nuestro = follow-up **2026-11-26** en Resolution Center. Apple **sin respuesta**. Sin nuevo ping hasta la fecha de revisión.
+Leído en App Store Connect (Revisión de apps + Historial):
 
-1. [ ] **2026-12-03:** Abrir **Apps → BoardComposer → App Review / Resolution Center**.
-2. [ ] Anotar estado vivo de la submission (`878b3b3b-…` / build **46**): ¿mensaje nuevo de Apple?
-3. [ ] **Si Apple contestó** → responder en el hilo (no reenviar `.pkg`). Usar material reservado de §7 (contexto cuenta / «EDF Developer») solo si preguntan.
-4. [ ] **Si sigue silencio** → **no** ARB. Preferir [Contact Us](https://developer.apple.com/contact/) → App Review / status; alternativa ping §8.2 en el mismo hilo.
-5. [ ] **Si hay rechazo formal** tras las respuestas 4.3 / 4.2.6 → entonces sí **una** apelación ARB (§8.3). Citar 4.3(a), 4.3(b) y 4.2.6 punto a punto.
-6. [ ] Build `1.0.0` (`47`) queda en reserva; **no** subir hasta que Apple diga reenviar o acepte.
-7. [ ] Hasta **2026-12-03:** no más mensajes a App Review (salvo que Apple escriba antes).
+- Submission `878b3b3b-9b09-46e8-843f-1c60268f74a1`, versión `0.4.4`, build **46**: **Pendiente de revisión** desde el 2026-12-01 11:35.
+- Historial: 2026-11-13 enviada → 2026-11-16 **Rechazado** (Apple) → 2026-12-01 reenviada desde nuestra cuenta, sin binario nuevo.
+- Hilo: 3 mensajes (Apple 2026-11-16; nuestros 2026-11-16 y 2026-11-26). Apple no ha escrito desde entonces.
 
-### 8.2 Ping por silencio (Resolution Center o Contact Us) — inglés
+Pasos:
+
+1. [ ] Preguntar el estado por [Contact Us](https://developer.apple.com/contact/) → App Review, con el texto de §8.2.
+2. [ ] **No** cancelar el envío. App Store Connect exige retirar la versión de la revisión para mandar otra compilación, así que la build `1.0.0` (`47`) sigue en reserva.
+3. [ ] **Si Apple escribe** → responder en el hilo. Material reservado de §7 (contexto cuenta / «EDF Developer») solo si preguntan.
+4. [ ] **Si Apple vuelve a rechazar** → valorar **una** apelación ARB (§8.3). **No** usar ARB mientras esté pendiente de revisión.
+
+### 8.2 Consulta de estado (Contact Us o Resolution Center) — inglés
+
+> Actualizado 2026-12-31. Antes de enviar, comprobar que el estado sigue siendo *Waiting for Review*.
 
 ```text
 Hello App Review Team,
 
-I am writing regarding BoardComposer (Apple ID 6834470521, version 0.4.4, build 46, Submission ID 878b3b3b-9b09-46e8-843f-1c60268f74a1).
+I am writing to ask about the status of BoardComposer for macOS (Apple ID 6834470521, version 0.4.4, build 46, Submission ID 878b3b3b-9b09-46e8-843f-1c60268f74a1). It has been "Waiting for Review" since December 1, 2026.
 
-On November 16 I replied in full to your nine questions about Guidelines 4.3 and 4.2.6. On November 26 I sent a short follow-up with one correction (codebase size). As instructed, I have not resubmitted the app.
+On November 16 the app was rejected under Guidelines 4.3 and 4.2.6, and I answered all nine of your questions in App Store Connect the same day. On November 26 I sent a short follow-up with one correction (codebase size). On December 1 I returned the same submission to the review queue, with the same build (46). I have not received any message from App Review since November 16.
 
-Could you please confirm whether my answers are sufficient to continue the review, or whether you need anything further (for example a screen recording, sample .bcproj files, or more detail on the solvers and exporters)?
+Could you please confirm that the submission is still progressing through the queue, and let me know whether you need anything further from me? I can provide a screen recording, sample .bcproj files, or more detail on the solvers and exporters.
 
 Thank you for your time.
 
@@ -398,7 +404,7 @@ Best regards,
 Eugenio de Frutos Sanchez
 ```
 
-### 8.3 Borrador App Review Board — **solo si hay rechazo formal**
+### 8.3 Borrador App Review Board — **solo si hay un nuevo rechazo**
 
 Enviar vía [Submit an appeal to App Review](https://developer.apple.com/contact/app-store/?topic=appeal). Una apelación. No mezclar petición de status.
 
@@ -408,7 +414,7 @@ Version / build under review: 0.4.4 / 46
 Submission ID: 878b3b3b-9b09-46e8-843f-1c60268f74a1
 Guidelines cited: 4.3(a), 4.3(b), 4.2.6
 
-I disagree with the rejection. I already replied in App Store Connect on 2026-11-16 answering all nine App Review questions in full, and followed up on 2026-11-26. I have not resubmitted, as instructed.
+I disagree with the rejection. I already replied in App Store Connect on 2026-11-16 answering all nine App Review questions in full, and followed up on 2026-11-26. On 2026-12-01 I returned the same submission to the review queue with the same build (46).
 
 How the app meets each cited requirement:
 
