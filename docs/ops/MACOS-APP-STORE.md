@@ -362,6 +362,7 @@ Las 5 capturas quedan en `~/Desktop/appstore-*.png` a `2880 × 1800` px (o `1440
 | 2026-11-30 | Fase 5 | Checklist + borradores §8: silencio ≠ App Review Board; ARB solo tras rechazo formal. Confirmado manual: **último mensaje nuestro 2026-11-26** (follow-up corto; sin párrafo cuenta / «EDF Developer»); **Apple sin respuesta**. Pausa contacto hasta **2026-12-03** → entonces Contact Us / §8.2. **No** reenviar build; **no** ARB por silencio | 🟡 Esperando Apple (revisar 2026-12-03) |
 | 2026-12-31 | Fase 5 | Estado leído en App Store Connect: **Pendiente de revisión** desde el **2026-12-01 11:35**. El Historial muestra «Rechazado» por Apple el 2026-11-16 y reenvío desde nuestra cuenta el 2026-12-01, con la misma submission (`878b3b3b-…`) y la misma build **46**. Sin mensajes de Apple desde el 2026-11-16. Borrador §8.2 actualizado, **sin enviar** | 🟡 En cola de revisión |
 | 2026-12-31 | Fase 5 | Consulta de estado (§8.2) **enviada a Apple**. Sin cambios en el envío ni en la build (**46**). A la espera de respuesta | 🟡 En cola de revisión |
+| 2026-12-31 | Fase 5 | **Respuesta de Developer Support**: caso escalado y **revisión exprés concedida** como excepción única. No piden información ni acciones. Si hay rechazo, el reenvío vuelve solo a la cola exprés. Sin plazo ni decisión sobre 4.3/4.2.6 | 🟡 En cola de revisión (exprés) |
 
 ---
 
@@ -377,18 +378,19 @@ Leído en App Store Connect (Revisión de apps + Historial):
 
 - Submission `878b3b3b-9b09-46e8-843f-1c60268f74a1`, versión `0.4.4`, build **46**: **Pendiente de revisión** desde el 2026-12-01 11:35.
 - Historial: 2026-11-13 enviada → 2026-11-16 **Rechazado** (Apple) → 2026-12-01 reenviada desde nuestra cuenta, sin binario nuevo.
-- Hilo: 3 mensajes (Apple 2026-11-16; nuestros 2026-11-16 y 2026-11-26). Apple no ha escrito desde entonces.
+- Hilo: 3 mensajes (Apple 2026-11-16; nuestros 2026-11-16 y 2026-11-26). App Review no ha escrito en el hilo desde entonces.
+- Developer Support contestó por correo a la consulta de §8.2: caso escalado y **revisión exprés concedida** como excepción única. No es una aprobación: no da plazo ni se pronuncia sobre 4.3/4.2.6. El número de caso está en el correo (este repositorio es público).
 
 Pasos:
 
-1. [x] Preguntar el estado a Apple con el texto de §8.2 — enviado el 2026-12-31.
+1. [x] Preguntar el estado a Apple con el texto de §8.2 — enviado el 2026-12-31; contestado (revisión exprés).
 2. [ ] **No** cancelar el envío. App Store Connect exige retirar la versión de la revisión para mandar otra compilación, así que la build `1.0.0` (`47`) sigue en reserva.
 3. [ ] **Si Apple escribe** → responder en el hilo. Material reservado de §7 (contexto cuenta / «EDF Developer») solo si preguntan.
-4. [ ] **Si Apple vuelve a rechazar** → valorar **una** apelación ARB (§8.3). **No** usar ARB mientras esté pendiente de revisión.
+4. [ ] **Si Apple vuelve a rechazar** → leer el motivo y elegir: corregir y reenviar (vuelve solo a la cola exprés, sin pedirla otra vez) o **una** apelación ARB (§8.3). **No** usar ARB mientras esté pendiente de revisión.
 
 ### 8.2 Consulta de estado (Contact Us o Resolution Center) — inglés
 
-> **Enviada a Apple el 2026-12-31.** No repetir mientras no haya respuesta o cambio de estado.
+> **Enviada a Apple el 2026-12-31 y contestada** (§8.1). No repetir: Apple no pide nada más por ahora.
 
 ```text
 Hello App Review Team,

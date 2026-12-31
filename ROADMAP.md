@@ -76,9 +76,10 @@ Revisión: `docs/masterplan/REVIEW-2026-11-23-planificacion.md`.
      **Inspector** (SCR-004); no más chips en la barra.
    - **Mac App Store (2026-12-31):** `0.4.4` build **46** 🟡 **pendiente de
      revisión** desde el 2026-12-01, tras el rechazo 4.3/4.2.6 del
-     2026-11-16. Consulta de estado enviada a Apple el 2026-12-31; a la
-     espera de respuesta. **No** cancelar el envío; `1.0.0` build **47** en
-     reserva. Detalle: `docs/ops/MACOS-APP-STORE.md` §8.
+     2026-11-16. Apple contestó a la consulta de estado del 2026-12-31:
+     **revisión exprés concedida**, sin acciones pendientes por nuestra
+     parte. **No** cancelar el envío; `1.0.0` build **47** en reserva.
+     Detalle: `docs/ops/MACOS-APP-STORE.md` §8.
 2. Ciclo **`0.4.4`** cerrado — duodécima ola cerrada (0078 entregada `#702`;
    undécima ola cerrada, 0074 entregada; 0073 entregada; 0072 entregada;
    0071 entregada; décima ola cerrada, 0070 entregada; 0069 entregada;
