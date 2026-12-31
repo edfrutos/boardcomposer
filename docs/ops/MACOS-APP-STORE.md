@@ -361,6 +361,7 @@ Las 5 capturas quedan en `~/Desktop/appstore-*.png` a `2880 × 1800` px (o `1440
 | 2026-11-26 | Fase 5 | Recordatorio enviado en Resolution Center (versión corta: solo corrección de ~45.000 líneas; **sin** párrafo de contexto de cuenta ni nota «EDF Developer» de la sección 7, reservados por si Apple pregunta). Build `1.0.0` (`47`) sin firmar generada y verificada manualmente (UI en inglés). TablaTeca respondida y de nuevo en revisión. Si silencio hacia ~2026-12-03 → Contact Us / ping Resolution Center (**no** ARB solo por silencio; ver §8) | 🟡 Esperando Apple |
 | 2026-11-30 | Fase 5 | Checklist + borradores §8: silencio ≠ App Review Board; ARB solo tras rechazo formal. Confirmado manual: **último mensaje nuestro 2026-11-26** (follow-up corto; sin párrafo cuenta / «EDF Developer»); **Apple sin respuesta**. Pausa contacto hasta **2026-12-03** → entonces Contact Us / §8.2. **No** reenviar build; **no** ARB por silencio | 🟡 Esperando Apple (revisar 2026-12-03) |
 | 2026-12-31 | Fase 5 | Estado leído en App Store Connect: **Pendiente de revisión** desde el **2026-12-01 11:35**. El Historial muestra «Rechazado» por Apple el 2026-11-16 y reenvío desde nuestra cuenta el 2026-12-01, con la misma submission (`878b3b3b-…`) y la misma build **46**. Sin mensajes de Apple desde el 2026-11-16. Borrador §8.2 actualizado, **sin enviar** | 🟡 En cola de revisión |
+| 2026-12-31 | Fase 5 | Consulta de estado (§8.2) **enviada a Apple**. Sin cambios en el envío ni en la build (**46**). A la espera de respuesta | 🟡 En cola de revisión |
 
 ---
 
@@ -380,14 +381,14 @@ Leído en App Store Connect (Revisión de apps + Historial):
 
 Pasos:
 
-1. [ ] Preguntar el estado por [Contact Us](https://developer.apple.com/contact/) → App Review, con el texto de §8.2.
+1. [x] Preguntar el estado a Apple con el texto de §8.2 — enviado el 2026-12-31.
 2. [ ] **No** cancelar el envío. App Store Connect exige retirar la versión de la revisión para mandar otra compilación, así que la build `1.0.0` (`47`) sigue en reserva.
 3. [ ] **Si Apple escribe** → responder en el hilo. Material reservado de §7 (contexto cuenta / «EDF Developer») solo si preguntan.
 4. [ ] **Si Apple vuelve a rechazar** → valorar **una** apelación ARB (§8.3). **No** usar ARB mientras esté pendiente de revisión.
 
 ### 8.2 Consulta de estado (Contact Us o Resolution Center) — inglés
 
-> Actualizado 2026-12-31. Antes de enviar, comprobar que el estado sigue siendo *Waiting for Review*.
+> **Enviada a Apple el 2026-12-31.** No repetir mientras no haya respuesta o cambio de estado.
 
 ```text
 Hello App Review Team,
