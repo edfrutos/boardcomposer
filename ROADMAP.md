@@ -67,13 +67,14 @@ Historial cloud `.bcproj`: spike `docs/masterplan/spikes/SPIKE-DT-0006-historial
 
 ## Próximo foco (operativo)
 
-Revisión: `docs/masterplan/REVIEW-2026-11-23-planificacion.md`.
+Revisión: `docs/masterplan/REVIEW-2027-01-01-planificacion.md`.
 
 1. Release **`0.4.4`** / `v0.4.4` publicado (2026-11-12). Ciclo
    **`1.0.0.dev0`** abierto (antes `0.4.5.dev0`); olas 51–56 🟢 cerradas;
-   cola vacía.
-   - **Ola 57 (sin abrir):** barra de estado reducida y métricas en el
-     **Inspector** (SCR-004); no más chips en la barra.
+   ola 57 🔵 abierta (IDE-0247…0249).
+   - **Ola 57 (abierta 2027-01-01):** la barra de estado pasa de 62 a 7
+     indicadores y las métricas van al **Inspector** (SCR-004). Orden:
+     Inspector (0247), barra (0248), limpieza (0249).
    - **Mac App Store (2026-12-31):** `0.4.4` build **46** 🟡 **pendiente de
      revisión** desde el 2026-12-01, tras el rechazo 4.3/4.2.6 del
      2026-11-16. Apple contestó a la consulta de estado del 2026-12-31:

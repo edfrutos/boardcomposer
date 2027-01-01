@@ -4,10 +4,10 @@
 ## Documento 4 — Backlog del Producto
 
 **Código:** DOC-004
-**Versión:** 1.3.75
+**Versión:** 1.3.76
 **Estado:** En revisión — actualizado
 **Fecha de creación:** 01/07/2026
-**Última revisión:** 15/11/2026
+**Última revisión:** 01/01/2027
 
 ---
 
@@ -317,6 +317,9 @@ Observaciones:
 | IDE-0244 | Barra: relación de forma máxima de retales | 🟢 | P3 |
 | IDE-0245 | Copiar la relación de forma máxima de retales | 🟢 | P3 |
 | IDE-0246 | Clic en la relación de forma máxima selecciona su solución | 🟢 | P3 |
+| IDE-0247 | Inspector: métricas de solución agrupadas | 🔵 | P2 |
+| IDE-0248 | Barra de estado reducida a siete indicadores | 🔵 | P2 |
+| IDE-0249 | Retirar código y documentación de la barra antigua | 🔵 | P2 |
 
 ### Estimaciones de esfuerzo (ideas abiertas)
 
@@ -557,6 +560,9 @@ Escala: **S** ≤ 1 semana · **M** 2–4 semanas · **L** 1–2 meses · **XL**
 | IDE-0244 | S | IDE-0241 | Entregado; `xrel. {value}` / `mxas {value}` = máximo de max(L,A)/min(L,A) de todos los retales; distinta de `relr.` y `arel.`; oculta si no hay retales; `1.00` si todos cuadrados; sin clic |
 | IDE-0245 | S | IDE-0244 | Entregado; copia el valor, sin `xrel.`; no avanza; solo menú, sin atajo (decisión 2026-11-24: Cmd+Alt+Shift+ agotado en letras, dígitos y F1–F12) |
 | IDE-0246 | S | IDE-0244 | Entregado; clic selecciona `solution:{index}`; arrastre no; no avanza |
+| IDE-0247 | S | — | Secciones Resumen, Áreas, Rotación, Puntuación y Retales; 41 valores que hoy solo están en la barra; mismos valores y formato; la barra no cambia. Contrato: `REVIEW-2027-01-01` §3 |
+| IDE-0248 | M | IDE-0247 | Quedan ruta, colocadas, omitidas, índice de solución, selección, kerf y zoom; acciones y atajos de copiar sin cambios; seleccionar tableros con retales pasa a menú |
+| IDE-0249 | S | IDE-0248 | `eventFilter`, `i18n`, tests, SCR, guía, UAT y texto de ficha `1.0.0`; no toca el envío `0.4.4` |
 
 ---
 
@@ -630,20 +636,20 @@ Quincuagésima tercera ola cerrada (0237 entregada).
 Quincuagésima cuarta ola cerrada (0240 entregada; ciclo `0.4.5.dev0`).
 Quincuagésima quinta ola cerrada (0243 entregada; ciclo `0.4.5.dev0`).
 Quincuagésima sexta ola cerrada (0246 entregada; ciclo `0.4.5.dev0`).
-Cola vacía; decidir panel de métricas antes de abrir ola 57.
+Quincuagésima séptima ola abierta (0247…0249; ciclo `1.0.0.dev0`).
 IDE-0007 🟢 MVP+eval (2026-09-12; LLM diferido).
 EP (001…003) Fase 3 entregadas. Snapshot:
-`REVIEW-2026-11-23-planificacion.md`.
+`REVIEW-2027-01-01-planificacion.md`.
 
 Próximo foco:
 
-1. Cola producto `0.4.5` vacía (ola 56 0244…0246 🟢). Decidir panel
-   que agrupe métricas antes que otra métrica en la barra. IDE-0101 e
-   IDE-0102 diferidas, sin costes. Bloqueados sin reanudar: DT-0006 C
+1. Ola 57 abierta: métricas en el Inspector (0247), barra reducida
+   (0248) y limpieza (0249), en ese orden. IDE-0101 e IDE-0102
+   diferidas, sin costes. Bloqueados sin reanudar: DT-0006 C
    (DEC-0010), IDE-0008 (SDK posterior), LLM (DEC-0011). Ops MAS:
-   esperando Apple (respuesta 4.3/4.2.6 16 nov; **no reenviar**).
+   revisión exprés concedida el 2026-12-31 (**no cancelar el envío**).
 
 2. Mantener piloto DT-0006 D; no abrir C sin demanda multi-usuario.
-3. Ciclo `0.4.5.dev0` abierto; `v0.4.4` publicado.
+3. Ciclo `1.0.0.dev0` abierto; `v0.4.4` publicado.
 4. Plugins (IDE-0008) — XL; no priorizar sin ADR-004 operativo.
 5. LLM opt-in — solo tras DEC-0011 / política de datos (eval ya cerrada).

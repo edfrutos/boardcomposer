@@ -128,6 +128,9 @@
 
 ### Documentación
 
+- Snapshot de planificación `REVIEW-2027-01-01-planificacion.md`: abre la ola 57
+  (IDE-0247…0249) con el inventario de los 62 indicadores de la barra de
+  estado y su reparto entre barra e Inspector.
 - Snapshot de planificación `REVIEW-2026-11-23-planificacion.md`:
   ola 55 abierta (0241 🟢 `#929`; 0242 🟡 `#930`; residual 0243);
   Issues = 0; **sin IDE nuevas** (cola no vacía). Ops MAS: `0.4.4`/46

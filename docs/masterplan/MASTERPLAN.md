@@ -1,12 +1,12 @@
 # BoardComposer — MASTERPLAN
 
-Última revisión: 2026-11-23.
+Última revisión: 2027-01-01.
 
 ## Estado actual
 
 - Fase de producto: **Fase 2 — BoardComposer Studio** (núcleo usable;
   Fase 3 plataforma entregada).
-- Versión de desarrollo: `0.4.5.dev0` (última estable: `0.4.4` /
+- Versión de desarrollo: `1.0.0.dev0` (última estable: `0.4.4` /
   `v0.4.4` publicada).
 - Core base consolidado y cubierto por tests (incluye kerf IDE-0020,
   veta IDE-0021, Skyline multipanel IDE-0022 y freeze/re-pack IDE-0030).
@@ -15,7 +15,7 @@
   etiquetas IDE-0026; secuencia IDE-0027).
 - Vertical multipanel MaxRects **y** Skyline, con compatibilidad de material
   y espesor, Workspace interactivo y suite Qt de arrastre/reasignación.
-- Snapshot de planificación: `REVIEW-2026-11-23-planificacion.md`.
+- Snapshot de planificación: `REVIEW-2027-01-01-planificacion.md`.
 
 ## Último bloque consolidado
 
@@ -398,8 +398,8 @@
    tercera ola cerrada (0237 entregada). Quincuagésima cuarta ola
    cerrada (0240 entregada; ciclo `0.4.5.dev0`). Quincuagésima quinta
    ola cerrada (0243 entregada; ciclo `0.4.5.dev0`). Quincuagésima
-   sexta ola cerrada (0246 entregada; ciclo `0.4.5.dev0`). Cola vacía;
-   decidir panel de métricas antes de abrir ola 57.
+   sexta ola cerrada (0246 entregada; ciclo `0.4.5.dev0`). Quincuagésima
+   séptima ola abierta (0247…0249; ciclo `1.0.0.dev0`).
 2. Mantener piloto DT-0006 D; no abrir C sin multi-usuario.
 3. Backlog grande bloqueado hasta demanda real:
    - DT-0006 **C** (API revisiones + ACL) — solo multi-usuario real + DOC-010.

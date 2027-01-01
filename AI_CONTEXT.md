@@ -53,7 +53,7 @@ alternativas comprensibles para que el usuario decida.
 - Exportar DXF: capas por rol (IDE-0041 `#654`) PANELS/PIECES/OFFCUTS/DIMS/SEQ/META.
 - Docs: mapa en `docs/README.md`; guía usuario `docs/user/GUIA-RAPIDA.md`;
   UAT visual `uat/studio/CHECKLIST-VISUAL.md`; planificación
-  `docs/masterplan/REVIEW-2026-11-20-planificacion.md`.
+  `docs/masterplan/REVIEW-2027-01-01-planificacion.md`.
 - Versión de desarrollo: `0.4.5.dev0` (última estable: `0.4.4` /
   `v0.4.4` publicada).
 - Preferencias: export/import JSON de taller (IDE-0049 `#664`); sin rutas
@@ -265,14 +265,15 @@ alternativas comprensibles para que el usuario decida.
 - Copiar la relación de forma máxima (IDE-0245; solo menú, sin atajo).
 - Clic en la relación de forma máxima selecciona esa solución
   (IDE-0246).
-- Próximo: cola vacía (ola 56 0244…0246 🟢 cerrada; ciclo `0.4.5.dev0`
-  tras `v0.4.4`; decidir panel de métricas antes de abrir ola 57; no
+- Próximo: ola 57 (ciclo `1.0.0.dev0`): métricas en el Inspector
+  (IDE-0247), barra reducida a siete indicadores (IDE-0248) y limpieza
+  (IDE-0249), en ese orden; no
   añadir más métricas a la barra; IDE-0101 e IDE-0102
-  diferidas, sin costes). Bloqueados sin reanudar: DT-0006 C, IDE-0008,
+  diferidas, sin costes. Bloqueados sin reanudar: DT-0006 C, IDE-0008,
   LLM; piloto DT-0006 D; Issues = 0; eval IDE-0007 cerrada; LLM /
-  plugins / C bloqueados. Ops MAS: `0.4.4`/46 TestFlight; Review
-  4.3/4.2.6 respondida (16 nov); esperando Apple (**no reenviar**).
-  Snapshot: `REVIEW-2026-11-23-planificacion.md`.
+  plugins / C bloqueados. Ops MAS: `0.4.4`/46 pendiente de
+  revisión; exprés concedida el 2026-12-31 (**no cancelar el envío**).
+  Snapshot: `REVIEW-2027-01-01-planificacion.md`.
 
 ## Fuentes de verdad
 
