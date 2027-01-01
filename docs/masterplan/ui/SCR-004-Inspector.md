@@ -3,9 +3,9 @@
 **Módulo:** BoardComposer Studio
 
 **Código:** SCR-004  
-**Versión:** 1.4.0  
+**Versión:** 1.5.0  
 **Estado:** Alineado con Studio  
-**Última revisión:** 22/09/2026
+**Última revisión:** 01/01/2027
 
 ---
 
@@ -98,18 +98,30 @@ No muestra en el Inspector: canto (sí en el diálogo Editar…).
 
 Al seleccionar una candidata (Comparador, Explorador o tras calcular):
 
-- Índice y estrategia
-- Piezas colocadas / omitidas (si parcial)
-- Largo y ancho totales (unidades de preferencias; persistencia mm)
-- Huecos internos % y material libre %
-- Coste estimado de material (€; tableros físicos × €/m² del catálogo;
-  «—» si el material no tiene precio; `*` si el coste es parcial)
-- Aviso si las soluciones están desactualizadas respecto al proyecto
-- Highlights del Comparador («mejor en…») si hay ≥ 2 candidatas
-- Fortalezas / debilidades cuando existen
-- Retales aprovechables: conteo + área total (prefs.units²) si `offcuts`
-  no vacío. JSON / Core siguen en mm².
-- Bloque de diagnóstico del solver al final cuando aplica
+Las métricas van en cinco secciones (IDE-0247), con los mismos valores y
+formato que la barra de estado. Medidas y áreas siguen las unidades de
+preferencias; JSON / Core siguen en mm.
+
+- **Resumen:** índice, estrategia, completa (sí / no), piezas colocadas,
+  piezas omitidas (número e identificadores), tableros usados, puntuación
+  total, largo y ancho totales y coste estimado de material (€; tableros
+  físicos × €/m² del catálogo; «—» si el material no tiene precio; `*` si
+  el coste es parcial). Highlights del Comparador si hay ≥ 2 candidatas y
+  aviso si las soluciones están desactualizadas.
+- **Áreas:** tableros consumidos; área usada, material libre y retales con
+  su porcentaje sobre los tableros; envolvente con su aprovechamiento;
+  huecos internos con su porcentaje sobre la envolvente.
+- **Rotación:** piezas rotadas y sin rotar, en número y porcentaje.
+- **Puntuación:** desperdicio, uso de material, cortes, regularidad y veta.
+- **Retales** (solo si hay): número y área total; mayor y menor con área,
+  medidas, cuota y relación de forma; áreas mediana y media; amplitud de
+  áreas; distribución de relaciones de forma.
+
+Las áreas mediana y media son valores calculados. Las medidas que las
+acompañan son las de un retal real (el central por área y el más próximo a
+la media) y van en su propia línea: pueden no coincidir con el área.
+
+Después, cuando aplica: fortalezas / debilidades y diagnóstico del solver.
 
 ### Sin solución
 

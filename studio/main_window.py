@@ -8562,94 +8562,214 @@ class MainWindow(QMainWindow):
         self.solution_differences.setPlainText("\n".join(diff.summary_lines()))
 
     def _show_layout_solution(self, solution):
-        solution_count = len(self.services.layout.solutions)
-        selected_index = self.services.layout.selected_solution_index + 1
-        strategy_name = self.services.layout.strategy_name or self._tr(
-            "inspector.strategy_unknown"
-        )
-
-        lines = [
-            self._tr("inspector.layout_title"),
-            "",
-            self._tr(
-                "inspector.solution",
-                current=selected_index,
-                total=solution_count,
-            ),
-            self._tr("inspector.strategy", name=strategy_name),
-            self._tr("inspector.placed", n=len(solution.placements)),
-            self._tr(
-                "inspector.total_length",
-                value=self._format_length(solution.total_length_mm),
-            ),
-            self._tr(
-                "inspector.total_width",
-                value=self._format_length(solution.total_width_mm),
-            ),
-            self._tr(
-                "inspector.internal_waste",
-                value=f"{solution.waste_ratio:.1%}",
-            ),
-            self._tr(
-                "inspector.free_material",
-                value=f"{self.services.layout.board_waste_ratio(solution):.1%}",
-            ),
-            self._tr(
-                "inspector.material_cost",
-                value=self._format_material_cost(
-                    self.services.layout.material_cost_estimate(solution)
-                ),
-            ),
+        """Show the selected solution in the Inspector, grouped (IDE-0247)."""
+        sections = [
+            self._solution_summary_lines(solution),
+            self._solution_area_lines(),
+            self._solution_rotation_lines(),
+            self._solution_score_lines(),
+            self._solution_offcut_lines(solution),
+            [
+                *(f"+ {item}" for item in solution.explanation.strengths),
+                *(f"- {item}" for item in solution.explanation.weaknesses),
+            ],
+            self.services.layout.stats_summary_lines(self._ui_language()),
         ]
 
-        if not solution.is_complete:
-            lines.append(
-                self._tr(
-                    "inspector.omitted",
-                    ids=", ".join(solution.omitted_piece_ids),
-                )
-            )
-
-        if solution.offcuts:
-            lines.append(
-                self._tr(
-                    "inspector.offcuts",
-                    n=len(solution.offcuts),
-                    area=self._format_area(solution.total_offcut_area_mm2),
-                )
-            )
-
-        if self.services.layout.solutions_outdated:
-            lines.append("")
-            lines.append(self._tr("inspector.solutions_outdated"))
-
-        highlights = self.services.layout.solution_highlights.get(
-            self.services.layout.selected_solution_index
-        )
-        if highlights:
-            lines.append(
-                self._tr(
-                    "inspector.highlights",
-                    items=", ".join(self._tr(key) for key in highlights),
-                )
-            )
-
-        if solution.explanation.strengths or solution.explanation.weaknesses:
-            lines.append("")
-            lines.extend(f"+ {strength}" for strength in solution.explanation.strengths)
-            lines.extend(
-                f"- {weakness}" for weakness in solution.explanation.weaknesses
-            )
-
-        stats_lines = self.services.layout.stats_summary_lines(self._ui_language())
-
-        if stats_lines:
-            lines.extend(["", *stats_lines])
+        lines = [self._tr("inspector.layout_title")]
+        for section in sections:
+            if section:
+                lines.extend(["", *section])
 
         self.inspector.setText("\n".join(lines))
         self.console.set_replay_solution(solution)
         self._update_solution_status()
         self._update_offcuts_status()
+
+    def _inspector_metric(self, key: str, **values: object) -> str:
+        """Inspector line. A metric without value reads as an em dash."""
+        empty = self._tr("inspector.empty_value")
+        return self._tr(
+            key,
+            **{
+                name: empty if value is None else value
+                for name, value in values.items()
+            },
+        )
+
+    def _solution_summary_lines(self, solution) -> list[str]:
+        layout = self.services.layout
+        metric = self._inspector_metric
+        omitted = str(len(solution.omitted_piece_ids))
+        if solution.omitted_piece_ids:
+            omitted = f"{omitted} ({', '.join(solution.omitted_piece_ids)})"
+
+        lines = [
+            self._tr("inspector.section_summary"),
+            metric(
+                "inspector.solution",
+                current=layout.selected_solution_index + 1,
+                total=len(layout.solutions),
+            ),
+            metric(
+                "inspector.strategy",
+                name=layout.strategy_name or self._tr("inspector.strategy_unknown"),
+            ),
+            metric("inspector.complete", value=self._selected_solution_complete_text()),
+            metric("inspector.placed", n=len(solution.placements)),
+            metric("inspector.omitted", value=omitted),
+            metric("inspector.panels_used", n=self._selected_solution_panel_count()),
+            metric("inspector.total_score", value=self._selected_solution_score_text()),
+            metric(
+                "inspector.total_length",
+                value=self._format_length(solution.total_length_mm),
+            ),
+            metric(
+                "inspector.total_width",
+                value=self._format_length(solution.total_width_mm),
+            ),
+            metric(
+                "inspector.material_cost",
+                value=self._format_material_cost(
+                    layout.material_cost_estimate(solution)
+                ),
+            ),
+        ]
+
+        highlights = layout.solution_highlights.get(layout.selected_solution_index)
+        if highlights:
+            lines.append(
+                metric(
+                    "inspector.highlights",
+                    items=", ".join(self._tr(key) for key in highlights),
+                )
+            )
+        if layout.solutions_outdated:
+            lines.append(self._tr("inspector.solutions_outdated"))
+        return lines
+
+    def _solution_area_lines(self) -> list[str]:
+        metric = self._inspector_metric
+        return [
+            self._tr("inspector.section_areas"),
+            metric(
+                "inspector.area_panels",
+                area=self._selected_solution_panel_area_text(),
+            ),
+            metric(
+                "inspector.area_used",
+                area=self._selected_solution_used_area_text(),
+                value=self._selected_solution_board_utilization_text(),
+            ),
+            metric(
+                "inspector.area_free",
+                area=self._selected_solution_board_waste_area_text(),
+                value=self._selected_solution_board_waste_text(),
+            ),
+            metric(
+                "inspector.area_offcuts",
+                area=self._selected_solution_offcut_area_text(),
+                value=self._selected_solution_offcut_ratio_text(),
+            ),
+            metric(
+                "inspector.area_bounding",
+                area=self._selected_solution_bounding_area_text(),
+                value=self._selected_solution_bounding_utilization_text(),
+            ),
+            metric(
+                "inspector.area_gaps",
+                area=self._selected_solution_waste_area_text(),
+                value=self._selected_solution_waste_text(),
+            ),
+        ]
+
+    def _solution_rotation_lines(self) -> list[str]:
+        return [
+            self._tr("inspector.section_rotation"),
+            self._inspector_metric(
+                "inspector.rotation_counts",
+                rotated=self._selected_solution_rotated_count(),
+                rotated_ratio=self._selected_solution_rotated_ratio_text(),
+                unrotated=self._selected_solution_unrotated_count(),
+                unrotated_ratio=self._selected_solution_unrotated_ratio_text(),
+            ),
+        ]
+
+    def _solution_score_lines(self) -> list[str]:
+        return [
+            self._tr("inspector.section_scores"),
+            self._inspector_metric(
+                "inspector.partial_scores",
+                waste=self._selected_solution_waste_score_text(),
+                usage=self._selected_solution_material_usage_score_text(),
+                cuts=self._selected_solution_cuts_score_text(),
+                regularity=self._selected_solution_regularity_score_text(),
+                grain=self._selected_solution_grain_score_text(),
+            ),
+        ]
+
+    def _solution_offcut_lines(self, solution) -> list[str]:
+        """Offcut statistics. Empty without offcuts: the section is hidden.
+
+        Median and mean areas are computed values; the sizes belong to a real
+        offcut, so they go on their own labelled line.
+        """
+        if not solution.offcuts:
+            return []
+        metric = self._inspector_metric
+        return [
+            self._tr("inspector.section_offcuts"),
+            metric(
+                "inspector.offcuts",
+                n=len(solution.offcuts),
+                area=self._format_area(solution.total_offcut_area_mm2),
+            ),
+            metric(
+                "inspector.offcut_largest",
+                area=self._selected_solution_largest_offcut_area_text(),
+                size=self._selected_solution_largest_offcut_size_text(),
+                share=self._selected_solution_largest_offcut_share_text(),
+                aspect=self._selected_solution_largest_offcut_aspect_text(),
+            ),
+            metric(
+                "inspector.offcut_smallest",
+                area=self._selected_solution_smallest_offcut_area_text(),
+                size=self._selected_solution_smallest_offcut_size_text(),
+                share=self._selected_solution_smallest_offcut_share_text(),
+                aspect=self._selected_solution_smallest_offcut_aspect_text(),
+            ),
+            metric(
+                "inspector.offcut_median_area",
+                area=self._selected_solution_median_offcut_area_text(),
+            ),
+            metric(
+                "inspector.offcut_median_piece",
+                size=self._selected_solution_median_offcut_size_text(),
+                aspect=self._selected_solution_median_offcut_aspect_text(),
+            ),
+            metric(
+                "inspector.offcut_mean_area",
+                area=self._selected_solution_mean_offcut_area_text(),
+            ),
+            metric(
+                "inspector.offcut_mean_piece",
+                size=self._selected_solution_mean_offcut_size_text(),
+                aspect=self._selected_solution_mean_offcut_aspect_text(),
+            ),
+            metric(
+                "inspector.offcut_area_span",
+                area=self._selected_solution_offcut_area_span_text(),
+            ),
+            metric(
+                "inspector.offcut_aspects",
+                average=self._selected_solution_offcut_aspect_average_text(),
+                median=self._selected_solution_offcut_aspect_median_text(),
+                geomean=self._selected_solution_offcut_aspect_geomean_text(),
+                stddev=self._selected_solution_offcut_aspect_stddev_text(),
+                span=self._selected_solution_offcut_aspect_span_text(),
+                maximum=self._selected_solution_offcut_aspect_max_text(),
+            ),
+        ]
 
     def _on_timeline_replay_step(self, solution, reveal_count: int) -> None:
         if solution is None:

@@ -50,7 +50,7 @@ El Inspector incorpora **41 valores** que hoy solo están en la barra.
 
 | ID | Título | Estado |
 |----|--------|--------|
-| IDE-0247 | Inspector: métricas de solución agrupadas | 🔵 |
+| IDE-0247 | Inspector: métricas de solución agrupadas | 🟡 |
 | IDE-0248 | Barra de estado reducida a siete indicadores | 🔵 |
 | IDE-0249 | Retirar código y documentación de la barra antigua | 🔵 |
 

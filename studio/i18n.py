@@ -1494,11 +1494,52 @@ _STRINGS: dict[str, dict[str, str]] = {
         "inspector.placed": "Piezas colocadas: {n}",
         "inspector.total_length": "Largo total: {value}",
         "inspector.total_width": "Ancho total: {value}",
-        "inspector.internal_waste": "Huecos internos: {value}",
         "inspector.free_material": "Material libre: {value}",
         "inspector.material_cost": "Coste material: {value}",
-        "inspector.omitted": "Piezas omitidas: {ids}",
+        "inspector.omitted": "Piezas omitidas: {value}",
         "inspector.offcuts": ("Retales aprovechables: {n} (área total {area})"),
+        "inspector.section_summary": "Resumen",
+        "inspector.section_areas": "Áreas",
+        "inspector.section_rotation": "Rotación",
+        "inspector.section_scores": "Puntuación",
+        "inspector.section_offcuts": "Retales",
+        "inspector.complete": "Completa: {value}",
+        "inspector.panels_used": "Tableros usados: {n}",
+        "inspector.total_score": "Puntuación total: {value}",
+        "inspector.area_panels": "Tableros consumidos: {area}",
+        "inspector.area_used": "Área usada: {area} ({value} de los tableros)",
+        "inspector.area_free": "Material libre: {area} ({value} de los tableros)",
+        "inspector.area_offcuts": "Área de retales: {area} ({value} de los tableros)",
+        "inspector.area_bounding": "Envolvente: {area} (aprovechamiento {value})",
+        "inspector.area_gaps": "Huecos internos: {area} ({value} de la envolvente)",
+        "inspector.rotation_counts": (
+            "Rotadas: {rotated} ({rotated_ratio}) · Sin rotar: {unrotated} "
+            "({unrotated_ratio})"
+        ),
+        "inspector.partial_scores": (
+            "Desperdicio: {waste} · Uso de material: {usage} · Cortes: {cuts} "
+            "· Regularidad: {regularity} · Veta: {grain}"
+        ),
+        "inspector.offcut_largest": (
+            "Mayor: {area} · {size} · {share} del total · relación de forma {aspect}"
+        ),
+        "inspector.offcut_smallest": (
+            "Menor: {area} · {size} · {share} del total · relación de forma {aspect}"
+        ),
+        "inspector.offcut_median_area": "Área mediana: {area}",
+        "inspector.offcut_median_piece": (
+            "Retal central por área: {size} · relación de forma {aspect}"
+        ),
+        "inspector.offcut_mean_area": "Área media: {area}",
+        "inspector.offcut_mean_piece": (
+            "Retal más próximo a la media: {size} · relación de forma {aspect}"
+        ),
+        "inspector.offcut_area_span": "Amplitud de áreas: {area}",
+        "inspector.offcut_aspects": (
+            "Relaciones de forma: media {average} · mediana {median} · "
+            "media geométrica {geomean} · desviación típica {stddev} · "
+            "amplitud {span} · máxima {maximum}"
+        ),
         "inspector.highlights": "Puntos clave: {items}",
         "inspector.no_solution": "Sin solución",
         "inspector.layout_cancelled": "Cálculo cancelado",
@@ -4181,11 +4222,51 @@ _STRINGS: dict[str, dict[str, str]] = {
         "inspector.placed": "Pieces placed: {n}",
         "inspector.total_length": "Total length: {value}",
         "inspector.total_width": "Total width: {value}",
-        "inspector.internal_waste": "Internal gaps: {value}",
         "inspector.free_material": "Free material: {value}",
         "inspector.material_cost": "Material cost: {value}",
-        "inspector.omitted": "Omitted pieces: {ids}",
+        "inspector.omitted": "Omitted pieces: {value}",
         "inspector.offcuts": ("Usable offcuts: {n} (total area {area})"),
+        "inspector.section_summary": "Summary",
+        "inspector.section_areas": "Areas",
+        "inspector.section_rotation": "Rotation",
+        "inspector.section_scores": "Score",
+        "inspector.section_offcuts": "Offcuts",
+        "inspector.complete": "Complete: {value}",
+        "inspector.panels_used": "Boards used: {n}",
+        "inspector.total_score": "Total score: {value}",
+        "inspector.area_panels": "Boards consumed: {area}",
+        "inspector.area_used": "Used area: {area} ({value} of the boards)",
+        "inspector.area_free": "Free material: {area} ({value} of the boards)",
+        "inspector.area_offcuts": "Offcut area: {area} ({value} of the boards)",
+        "inspector.area_bounding": "Bounding area: {area} (utilization {value})",
+        "inspector.area_gaps": "Internal gaps: {area} ({value} of the bounding area)",
+        "inspector.rotation_counts": (
+            "Rotated: {rotated} ({rotated_ratio}) · Unrotated: {unrotated} "
+            "({unrotated_ratio})"
+        ),
+        "inspector.partial_scores": (
+            "Waste: {waste} · Material usage: {usage} · Cuts: {cuts} · "
+            "Regularity: {regularity} · Grain: {grain}"
+        ),
+        "inspector.offcut_largest": (
+            "Largest: {area} · {size} · {share} of the total · aspect ratio {aspect}"
+        ),
+        "inspector.offcut_smallest": (
+            "Smallest: {area} · {size} · {share} of the total · aspect ratio {aspect}"
+        ),
+        "inspector.offcut_median_area": "Median area: {area}",
+        "inspector.offcut_median_piece": (
+            "Middle offcut by area: {size} · aspect ratio {aspect}"
+        ),
+        "inspector.offcut_mean_area": "Mean area: {area}",
+        "inspector.offcut_mean_piece": (
+            "Offcut closest to the mean: {size} · aspect ratio {aspect}"
+        ),
+        "inspector.offcut_area_span": "Area span: {area}",
+        "inspector.offcut_aspects": (
+            "Aspect ratios: mean {average} · median {median} · geometric mean "
+            "{geomean} · standard deviation {stddev} · span {span} · maximum {maximum}"
+        ),
         "inspector.highlights": "Key points: {items}",
         "inspector.no_solution": "No solution",
         "inspector.layout_cancelled": "Calculation cancelled",
