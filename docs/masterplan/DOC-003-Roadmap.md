@@ -3,10 +3,10 @@
 ## Documento 3 — Roadmap del Producto
 
 **Código:** DOC-003  
-**Versión:** 1.3.66  
+**Versión:** 1.3.67  
 **Estado:** En revisión — actualizado  
 **Fecha de creación:** 01/07/2026  
-**Última revisión:** 15/11/2026
+**Última revisión:** 01/01/2027
 
 Resumen operativo paralelo: `ROADMAP.md` en la raíz del repo.
 
@@ -234,12 +234,12 @@ segunda ola cerrada (0234 entregada). Quincuagésima tercera ola
 cerrada (0237 entregada). Quincuagésima cuarta ola cerrada (0240
 entregada; ciclo `0.4.5.dev0`). Quincuagésima quinta ola cerrada
 (0243 entregada). Quincuagésima sexta ola cerrada (0246 entregada).
-Cola vacía; decidir panel de métricas antes de abrir ola 57.
-Revisión: `REVIEW-2026-11-23-planificacion.md`.
+Quincuagésima séptima ola abierta (0247…0249; ciclo `1.0.0.dev0`).
+Revisión: `REVIEW-2027-01-01-planificacion.md`.
 
 Pendiente de:
 
-- Cola producto `0.4.5` vacía (ola 56 0244…0246 🟢; IDE-0101 e IDE-0102 diferidas, sin costes). Ops MAS: esperando Apple (**no reenviar**). Bloqueados sin reanudar: DT-0006 C,
+- Ola 57 (IDE-0247…0249 🔵): métricas en el Inspector y barra reducida; IDE-0101 e IDE-0102 diferidas, sin costes. Ops MAS: revisión exprés concedida el 2026-12-31 (**no cancelar el envío**). Bloqueados sin reanudar: DT-0006 C,
   IDE-0008, LLM;
 - Piloto DT-0006 D (activo; C diferida);
 - aprobar como hoja de ruta oficial del proyecto.

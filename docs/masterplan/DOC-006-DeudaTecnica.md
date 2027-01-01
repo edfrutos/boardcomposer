@@ -210,8 +210,8 @@ IDE-0079…0082 🔵 sin PR de producto; Issues = 0.
 
 ## Estado
 
-**Estado actual:** 🟢 Actualizado — revisado para ciclo `0.4.5.dev0`; snapshot
-2026-11-23 en `REVIEW-2026-11-23-planificacion.md` (abiertas = 1, DT-0006).
+**Estado actual:** 🟢 Actualizado — revisado para ciclo `1.0.0.dev0`; snapshot
+2027-01-01 en `REVIEW-2027-01-01-planificacion.md` (abiertas = 1, DT-0006).
 Históricos: `REVIEW-2026-09-11`…`11-21` (abiertas = 1, DT-0006).
 
 Próximo foco:
@@ -221,10 +221,10 @@ Próximo foco:
   con multi-usuario real.
 - IDE-0007: MVP explicación local + eval humana cerrada 2026-09-12
   (`spikes/SPIKE-IDE-0007-asistente-ia.md`); LLM diferido (DEC-0011).
-- Cola producto ciclo `0.4.5.dev0`: ola 51–56 cerradas (0246); cola
-  vacía; decidir panel de métricas antes de ola 57. Ciclo `0.4.4`
+- Cola producto ciclo `1.0.0.dev0`: olas 51–56 cerradas (0246); ola 57
+  abierta (0247…0249). Ciclo `0.4.4`
   cerrado (0025…0228; corte `v0.4.4`). IDE-0101 e
   IDE-0102 diferidas (sin costes). Ops MAS: build 46 TestFlight;
-  Review 4.3/4.2.6 respondida 16 nov; esperando Apple (**no reenviar**).
+  revisión exprés concedida el 2026-12-31 (**no cancelar el envío**).
 - Aplicar métricas de la sección «Métricas mínimas por release» en cada corte.
 - Vincular revisión DOC-006 al cierre de sprint y a `uat/RELEASE-SMOKE.md`.
