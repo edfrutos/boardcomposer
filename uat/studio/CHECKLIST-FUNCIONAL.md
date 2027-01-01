@@ -72,6 +72,9 @@ Flujos de referencia: FLW-001…006 y pantallas SCR-001…007 en
 - [ ] Inspector tablero: área de una hoja, sin multiplicar la cantidad
   (IDE-0059).
 - [x] Inspector pieza: área L×A (IDE-0055).
+- [ ] Inspector solución: secciones Resumen, Áreas, Rotación, Puntuación y
+  Retales; sin retales, esa sección no aparece; cambia con la candidata,
+  las unidades y el idioma (IDE-0247).
 - [x] **Cmd+Alt+I** copia el texto del Inspector (IDE-0057).
 - [x] Menú contextual pieza: editar / duplicar / eliminar / copiar ID / renombrar.
 - [x] Menú contextual tablero: editar / duplicar / eliminar / copiar ID / renombrar.

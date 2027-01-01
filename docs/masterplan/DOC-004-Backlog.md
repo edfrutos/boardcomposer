@@ -4,7 +4,7 @@
 ## Documento 4 — Backlog del Producto
 
 **Código:** DOC-004
-**Versión:** 1.3.76
+**Versión:** 1.3.77
 **Estado:** En revisión — actualizado
 **Fecha de creación:** 01/07/2026
 **Última revisión:** 01/01/2027
@@ -317,7 +317,7 @@ Observaciones:
 | IDE-0244 | Barra: relación de forma máxima de retales | 🟢 | P3 |
 | IDE-0245 | Copiar la relación de forma máxima de retales | 🟢 | P3 |
 | IDE-0246 | Clic en la relación de forma máxima selecciona su solución | 🟢 | P3 |
-| IDE-0247 | Inspector: métricas de solución agrupadas | 🔵 | P2 |
+| IDE-0247 | Inspector: métricas de solución agrupadas | 🟡 | P2 |
 | IDE-0248 | Barra de estado reducida a siete indicadores | 🔵 | P2 |
 | IDE-0249 | Retirar código y documentación de la barra antigua | 🔵 | P2 |
 
@@ -560,7 +560,7 @@ Escala: **S** ≤ 1 semana · **M** 2–4 semanas · **L** 1–2 meses · **XL**
 | IDE-0244 | S | IDE-0241 | Entregado; `xrel. {value}` / `mxas {value}` = máximo de max(L,A)/min(L,A) de todos los retales; distinta de `relr.` y `arel.`; oculta si no hay retales; `1.00` si todos cuadrados; sin clic |
 | IDE-0245 | S | IDE-0244 | Entregado; copia el valor, sin `xrel.`; no avanza; solo menú, sin atajo (decisión 2026-11-24: Cmd+Alt+Shift+ agotado en letras, dígitos y F1–F12) |
 | IDE-0246 | S | IDE-0244 | Entregado; clic selecciona `solution:{index}`; arrastre no; no avanza |
-| IDE-0247 | S | — | Secciones Resumen, Áreas, Rotación, Puntuación y Retales; 41 valores que hoy solo están en la barra; mismos valores y formato; la barra no cambia. Contrato: `REVIEW-2027-01-01` §3 |
+| IDE-0247 | S | — | En curso; secciones Resumen, Áreas, Rotación, Puntuación y Retales; 41 valores que hoy solo están en la barra; mismos valores y formato; la barra no cambia. Contrato: `REVIEW-2027-01-01` §3 |
 | IDE-0248 | M | IDE-0247 | Quedan ruta, colocadas, omitidas, índice de solución, selección, kerf y zoom; acciones y atajos de copiar sin cambios; seleccionar tableros con retales pasa a menú |
 | IDE-0249 | S | IDE-0248 | `eventFilter`, `i18n`, tests, SCR, guía, UAT y texto de ficha `1.0.0`; no toca el envío `0.4.4` |
 

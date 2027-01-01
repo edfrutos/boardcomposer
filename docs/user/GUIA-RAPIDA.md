@@ -209,10 +209,11 @@ Dock **Cmd+2**. Detalle de la selección y del layout.
   % uso, retales) si hay layout; en piezas, veta (libre o fija) y posición
   o «sin colocar» (con consejo de colocar vía Explorador). Rotación
   `0°`/`90°` si está colocada; `—` si no.
-- Tras **Calcular layout**: métricas de la candidata (piezas, huecos,
-  material libre, coste de tableros si el catálogo tiene €/m², omitidas,
-  puntos clave). Largos, anchos y área de retales usan las **unidades**
-  de Preferencias (mm / cm / in). El proyecto sigue guardando mm.
+- Tras **Calcular layout**: métricas de la candidata en cinco secciones:
+  **Resumen** (piezas, tableros, puntuación, medidas, coste si el catálogo
+  tiene €/m²), **Áreas**, **Rotación**, **Puntuación** y **Retales** (solo
+  si hay). Medidas y áreas usan las **unidades** de Preferencias
+  (mm / cm / in). El proyecto sigue guardando mm.
 - **Retales** son **informativos** — no inventario reutilizable automático.
 - Si el inventario cambió tras calcular, el Inspector también avisa de
   soluciones desactualizadas.

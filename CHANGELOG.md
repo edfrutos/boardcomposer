@@ -11,6 +11,11 @@
 - Versión de distribución MAS `1.0.0` (build `47`); ciclo `1.0.0.dev0`
   sustituye a `0.4.5.dev0`. Nombre de ficha unificado: **BoardComposer
   Studio** (ES/EN).
+- Inspector de solución: métricas agrupadas en Resumen, Áreas, Rotación,
+  Puntuación y Retales (IDE-0247). Incorpora 41 valores que solo estaban
+  en la barra de estado, con nombres completos y el mismo formato. La
+  sección Retales no aparece si no hay. **Cmd+Alt+I** copia todo el texto.
+  La barra de estado no cambia. Sin bump `.bcproj`; no cambia el solver.
 - Copyright (`NSHumanReadableCopyright`) y `organizationName` de Qt pasan
   de «EDF Developer» al *Seller name* de App Store Connect: Eugenio de
   Frutos Sanchez.
